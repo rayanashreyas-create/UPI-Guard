@@ -35,6 +35,7 @@ def main(tasks):
         print("1. View Tasks")
         print("2. Add Task")
         print("3. Exit")
+        
         choice = input("Enter your choice (1-3): ")
 
         if choice == "1":
