@@ -1,17 +1,19 @@
-# 📝 To-Do List (Python)
+#UPI-Guard: Fraud Detection API
 
-A simple Python command-line *To-Do List* application.  
-It lets you view tasks, add new tasks, and stores them in a file so they remain saved after closing.
+A lightweight, secure REST API built with FastAPI and SQLite designed to analyze UPI transactions, flag risk levels, and block suspicious activity.
 
-## 🚀 Features
-- View all saved tasks
-- Add new tasks
-- Tasks are saved in tasks.txt
+##Key Features
+* **API Key Security**: Endpoint protection using 'X-API-Key' header authentication.
+* **Risk Engine**: Automated rule evaluation for low, medium, and high-risk accounts.
+* **Database Persistence**: Stores all transaction logs in SQLite via SQLAlchemy.
+* **Automated Testing**: Full test coverage using 'pytest' and FastAPI 'TestClient'.
 
-## 📦 Requirements
-- Python 3.x
+## Tech Stack
+* **Framework**: FastAPI
+* **Database**: SQLite / SQLAlchemy
+* **Testing**: Pytest
+* **Language**: Python 3.13
 
-## ▶️ How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/rayanashreyas-create/to-do-list.git
+## Running the API
+' ' 'bash
+uvicorn main:app --reload
