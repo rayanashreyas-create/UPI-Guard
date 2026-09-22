@@ -3,6 +3,7 @@ _pycache_/
 *.pyc
 *.pyo
 *.pyd
+transactions.db
 
 # Ignore environment files
 .env
